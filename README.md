@@ -1,6 +1,6 @@
 # 🚀 Game Sentiment Analysis: Player Insights & Retention Strategy
 
-![Python](https://img.shields.io/badge/Python-3.x-blue?style=for-the-badge&logo=python)
+![Python](https://img.shields.io/badge/Python-3.13.3-blue?style=for-the-badge&logo=python)
 ![Data Analysis](https://img.shields.io/badge/Analyst-Business_Intelligence-green?style=for-the-badge)
 ![Status](https://img.shields.io/badge/Status-In--Progress-orange?style=for-the-badge)
 
